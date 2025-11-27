@@ -1,0 +1,14 @@
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\bin\Debug\net9.0\Polimorfismo2.exe
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\bin\Debug\net9.0\Polimorfismo2.deps.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\bin\Debug\net9.0\Polimorfismo2.runtimeconfig.json
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\bin\Debug\net9.0\Polimorfismo2.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\bin\Debug\net9.0\Polimorfismo2.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.AssemblyInfoInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.AssemblyInfo.cs
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.csproj.CoreCompileInputs.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\refint\Polimorfismo2.dll
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.pdb
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\Polimorfismo2.genruntimeconfig.cache
+C:\Users\cleid\Desktop\beterraba\projetos\poo c#\Polimorfismo2\obj\Debug\net9.0\ref\Polimorfismo2.dll
